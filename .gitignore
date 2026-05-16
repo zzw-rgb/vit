@@ -1,0 +1,57 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datasets and local images
+dataset/
+data/
+animals/
+images_test/
+test_images/
+
+# Training outputs
+runs/
+weights/
+checkpoints/
+logs/
+
+# Model weights and exported artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.safetensors
+
+# Large array/data files
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Matplotlib / notebook noise
+.ipynb_checkpoints/
+*.log
